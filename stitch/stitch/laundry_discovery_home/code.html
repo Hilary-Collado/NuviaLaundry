@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Laundry Discovery Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display selection:bg-primary/30">
+<!-- iOS Status Bar Spacer -->
+<div class="h-12 w-full"></div>
+<!-- Main Container -->
+<main class="max-w-md mx-auto min-h-screen pb-24 px-5">
+<!-- Header & Location -->
+<header class="flex items-center justify-between mb-6">
+<div class="flex flex-col">
+<span class="text-xs font-medium text-primary uppercase tracking-wider">Pickup Location</span>
+<button class="flex items-center space-x-1 group">
+<span class="text-lg font-semibold dark:text-white group-hover:text-primary transition-colors">5th Avenue, New York</span>
+<span class="material-icons text-primary text-xl">expand_more</span>
+</button>
+</div>
+<div class="relative">
+<div class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center overflow-hidden border border-slate-300 dark:border-slate-700">
+<img class="w-full h-full object-cover" data-alt="User profile picture with a smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBytqm31PB0Qy8HvWOXn6DEZLcGrlTLEfeYDu9wVo7Jx-aQcqGUn8d6rpyM-YFj0HfTLe_yfsGLPpGyB3x02luXzR3d0FeU81YF7ZXVh9YuygOc5vna6bErwd7uVK6msH-KeSPHH7HahZWHTFizp4-P_16CnvSkvK4s5UneYrIlsmUKbU_rr2zcFql5oYSkLVc3ZSri4LR-vuDbif8RCKi-GYR4L5PMFnR6bk_6ZV6Useqz6V0f0jWodG1TvHfaq6y3CZKOk77lvh9K"/>
+</div>
+<div class="absolute -top-1 -right-1 w-3 h-3 bg-red-500 rounded-full border-2 border-background-dark"></div>
+</div>
+</header>
+<!-- Search Bar -->
+<div class="relative mb-8">
+<span class="material-icons absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="w-full h-14 pl-12 pr-4 bg-white dark:bg-slate-800/50 border-none rounded-full shadow-sm ring-1 ring-slate-200 dark:ring-slate-700/50 focus:ring-2 focus:ring-primary focus:outline-none transition-all placeholder:text-slate-400" placeholder="Search for laundries nearby..." type="text"/>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-transform">
+<span class="material-icons text-xl">tune</span>
+</button>
+</div>
+<!-- Service Categories -->
+<section class="mb-8">
+<div class="flex items-center justify-between mb-4 px-1">
+<h2 class="text-lg font-bold">Services</h2>
+<a class="text-primary text-sm font-medium" href="#">See all</a>
+</div>
+<div class="flex space-x-4 overflow-x-auto hide-scrollbar pb-2">
+<!-- Individual -->
+<button class="flex-shrink-0 flex flex-col items-center space-y-2 group">
+<div class="w-16 h-16 rounded-full bg-primary/10 dark:bg-primary/20 flex items-center justify-center group-hover:bg-primary transition-colors duration-300">
+<span class="material-icons text-primary group-hover:text-white transition-colors">checkroom</span>
+</div>
+<span class="text-xs font-medium dark:text-slate-300">Individual</span>
+</button>
+<!-- Sets -->
+<button class="flex-shrink-0 flex flex-col items-center space-y-2 group">
+<div class="w-16 h-16 rounded-full bg-primary/10 dark:bg-primary/20 flex items-center justify-center group-hover:bg-primary transition-colors duration-300">
+<span class="material-icons text-primary group-hover:text-white transition-colors">styler</span>
+</div>
+<span class="text-xs font-medium dark:text-slate-300">Sets</span>
+</button>
+<!-- Bulk Bag -->
+<button class="flex-shrink-0 flex flex-col items-center space-y-2 group">
+<div class="w-16 h-16 rounded-full bg-primary/10 dark:bg-primary/20 flex items-center justify-center group-hover:bg-primary transition-colors duration-300">
+<span class="material-icons text-primary group-hover:text-white transition-colors">shopping_bag</span>
+</div>
+<span class="text-xs font-medium dark:text-slate-300">Per Bag</span>
+</button>
+<!-- Dry Clean -->
+<button class="flex-shrink-0 flex flex-col items-center space-y-2 group">
+<div class="w-16 h-16 rounded-full bg-primary/10 dark:bg-primary/20 flex items-center justify-center group-hover:bg-primary transition-colors duration-300">
+<span class="material-icons text-primary group-hover:text-white transition-colors">dry_cleaning</span>
+</div>
+<span class="text-xs font-medium dark:text-slate-300">Dry Clean</span>
+</button>
+<!-- Express -->
+<button class="flex-shrink-0 flex flex-col items-center space-y-2 group">
+<div class="w-16 h-16 rounded-full bg-primary/10 dark:bg-primary/20 flex items-center justify-center group-hover:bg-primary transition-colors duration-300">
+<span class="material-icons text-primary group-hover:text-white transition-colors">bolt</span>
+</div>
+<span class="text-xs font-medium dark:text-slate-300">Express</span>
+</button>
+</div>
+</section>
+<!-- Promo Banner -->
+<section class="mb-8">
+<div class="w-full h-40 relative rounded-xl overflow-hidden bg-primary shadow-xl shadow-primary/20 group">
+<img class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-overlay scale-110 group-hover:scale-100 transition-transform duration-700" data-alt="Stacked fresh clean laundry textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCblbF5fKoCIsty5ycckIZx2HWh5mkYjkeo-0ebaKXmDrwWGbfW69cYYXQQToAGTwK43BJKBamQXHzol9QzHiFwR56zEZd1QqaR-tGawQSp1A0OQ6f1KxnzF8CPvQqsbHrFNYOUxXFdlcG9AjlyMidvnVhXKXdok7WefEul7fCDgtG_AgiMn6rWLbbjHJzJZTWZDbPCwxfPIzS7brnNUeHPhYfWjVHfjjxh3UuXPiiA_KuRe_x547tiVJOzK3RDL2xhCNxOCe7S44Aj"/>
+<div class="relative h-full flex flex-col justify-center px-6">
+<h3 class="text-white text-2xl font-bold leading-tight max-w-[200px]">30% Off your first weekly bag</h3>
+<p class="text-white/80 text-sm mt-2 font-medium">Use code: LAUNDRY30</p>
+<div class="mt-4">
+<button class="bg-white text-primary px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider hover:bg-slate-50 transition-colors">Claim Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Nearby Laundries -->
+<section class="mb-4">
+<div class="flex items-center justify-between mb-4 px-1">
+<h2 class="text-lg font-bold">Recommended Nearby</h2>
+<div class="flex items-center space-x-2">
+<button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+<span class="material-icons text-sm">map</span>
+</button>
+</div>
+</div>
+<div class="space-y-4">
+<!-- Card 1 -->
+<div class="bg-white dark:bg-slate-800/40 rounded-lg overflow-hidden border border-slate-200 dark:border-slate-700/50 hover:border-primary transition-colors cursor-pointer group">
+<div class="relative h-44 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Clean laundry shop interior with modern machines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5VhHUM7pDE5iYkOYbDZEfrXMn-ML5rLJV3nwLpjrzfUWYkzRn4gUzh07gmw9D1g4dNOHOM6pNMR5cn-mZNWln5Qo_QNf1SVE1GdapcmribY5owafH9oOkymc-Ilu20cK-z_yrmmivahW9Wqgt2FIEL2EPHieOWu4K7Zs4bwTn5-xmz2etghjXup3i9cjUZRv8bplSgPVj2NE0bdW-PCWPRoVZrbNc0ZVbU7PBBKIdlo6Qlf3_7I31siP4Zaz1im1w1QuvN03_LuKX"/>
+<div class="absolute top-3 right-3 flex space-x-2">
+<span class="bg-background-dark/80 ios-blur text-white text-[10px] font-bold px-2.5 py-1 rounded-full flex items-center space-x-1">
+<span class="material-icons text-primary text-[14px]">star</span>
+<span>4.9</span>
+</span>
+</div>
+<div class="absolute bottom-3 left-3">
+<span class="bg-primary text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest shadow-lg">Premium Service</span>
+</div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-bold text-lg dark:text-white">Eco-Wash Hub</h3>
+<span class="text-primary font-bold">$12.50+</span>
+</div>
+<div class="flex items-center space-x-3 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center">
+<span class="material-icons text-base mr-1 text-slate-400">schedule</span>
+<span>24h Express</span>
+</div>
+<div class="w-1 h-1 rounded-full bg-slate-300"></div>
+<div class="flex items-center">
+<span class="material-icons text-base mr-1 text-slate-400">place</span>
+<span>1.2 miles</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white dark:bg-slate-800/40 rounded-lg overflow-hidden border border-slate-200 dark:border-slate-700/50 hover:border-primary transition-colors cursor-pointer group">
+<div class="relative h-44 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Stack of neatly folded cotton towels" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4Nyfg23jJmTSawRD0bkAOZRc3UZ56CDk210x6iNa6fm0C5q9r4RgCR9kGj1CmxfLQz-GI1RVDjsmVCZTNGZTlsaaNGknGDc7myPM2sj0UWh93nTtqEax3wwFkiadM2Ok2PH8EXUaUYPBmoQykZsqlspXRav3LpAMKGmIAYgFQbX4egNpPxv5cVe6dy1wJzu5LRdoDnSPQAaaGftHrTl_-U2chLOFY6keihhkCGZ13hbBLEXdKe3800AMkY8fphaA5Y95hZjf_P8V2"/>
+<div class="absolute top-3 right-3 flex space-x-2">
+<span class="bg-background-dark/80 ios-blur text-white text-[10px] font-bold px-2.5 py-1 rounded-full flex items-center space-x-1">
+<span class="material-icons text-primary text-[14px]">star</span>
+<span>4.7</span>
+</span>
+</div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-bold text-lg dark:text-white">Spin Cycle Studios</h3>
+<span class="text-primary font-bold">$9.00+</span>
+</div>
+<div class="flex items-center space-x-3 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center">
+<span class="material-icons text-base mr-1 text-slate-400">schedule</span>
+<span>12h Turnaround</span>
+</div>
+<div class="w-1 h-1 rounded-full bg-slate-300"></div>
+<div class="flex items-center">
+<span class="material-icons text-base mr-1 text-slate-400">place</span>
+<span>0.8 miles</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white dark:bg-slate-800/40 rounded-lg overflow-hidden border border-slate-200 dark:border-slate-700/50 hover:border-primary transition-colors cursor-pointer group">
+<div class="relative h-44 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern minimalist washing machine setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt4mEvOkGUBW4QK3WCr68nMn1au-VWDWj8__y-sETdgc43orZ7JVMdVeA7YMEs2-EMah6B9dgZnHsUqqiCDWcrxD6lTu2cQZ1uy2iCXJs1q8YB0d0V1tA4JgB7PAz4npxW7FSMlISpa5lL8UkpIjagRfp7SNIlDZB4-zYm_raS5vTA45SkwovxkVIFmmuv1E8kna2GfLIH61qKHYXwVJxgwHpZq89z_qLac6dGoIASYPNI1z5rOyfUXkQsNQpwKnrg2OJhZHrJcTcr"/>
+<div class="absolute top-3 right-3 flex space-x-2">
+<span class="bg-background-dark/80 ios-blur text-white text-[10px] font-bold px-2.5 py-1 rounded-full flex items-center space-x-1">
+<span class="material-icons text-primary text-[14px]">star</span>
+<span>4.5</span>
+</span>
+</div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-bold text-lg dark:text-white">Pure &amp; Fresh Laundry</h3>
+<span class="text-primary font-bold">$15.00+</span>
+</div>
+<div class="flex items-center space-x-3 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center">
+<span class="material-icons text-base mr-1 text-slate-400">schedule</span>
+<span>Same Day</span>
+</div>
+<div class="w-1 h-1 rounded-full bg-slate-300"></div>
+<div class="flex items-center">
+<span class="material-icons text-base mr-1 text-slate-400">place</span>
+<span>2.5 miles</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md bg-white/80 dark:bg-background-dark/80 ios-blur border-t border-slate-200 dark:border-slate-800 px-6 py-3 flex justify-between items-center z-50">
+<button class="flex flex-col items-center space-y-1 text-primary">
+<span class="material-icons">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Discover</span>
+</button>
+<button class="flex flex-col items-center space-y-1 text-slate-400 hover:text-primary transition-colors">
+<span class="material-icons">receipt_long</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">My Orders</span>
+</button>
+<div class="relative -top-8">
+<button class="w-14 h-14 bg-primary text-white rounded-full shadow-xl shadow-primary/30 flex items-center justify-center hover:scale-110 active:scale-95 transition-transform">
+<span class="material-icons text-2xl">local_laundry_service</span>
+</button>
+</div>
+<button class="flex flex-col items-center space-y-1 text-slate-400 hover:text-primary transition-colors">
+<span class="material-icons">notifications</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Updates</span>
+</button>
+<button class="flex flex-col items-center space-y-1 text-slate-400 hover:text-primary transition-colors">
+<span class="material-icons">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
+</button>
+</nav>
+</body></html>

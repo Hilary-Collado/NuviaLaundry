@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Profile - Laundry Service</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display min-h-screen flex justify-center">
+<!-- Mobile Container (iPhone Form Factor) -->
+<div class="w-full max-w-md bg-background-light dark:bg-background-dark min-h-screen relative overflow-hidden flex flex-col">
+<!-- Status Bar Mock -->
+<div class="h-12 w-full flex justify-between items-center px-8 pt-4">
+<span class="text-sm font-semibold">9:41</span>
+<div class="flex gap-1.5 items-center">
+<span class="material-icons-round text-sm">signal_cellular_alt</span>
+<span class="material-icons-round text-sm">wifi</span>
+<span class="material-icons-round text-sm rotate-90">battery_full</span>
+</div>
+</div>
+<!-- Header Section -->
+<header class="px-6 pt-8 pb-6 flex flex-col items-center">
+<div class="relative mb-4">
+<div class="w-28 h-28 rounded-full border-4 border-primary/20 p-1">
+<img alt="User Profile" class="w-full h-full object-cover rounded-full" data-alt="Close up portrait of a smiling man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRmQ5kwTeZHH3LOaonSJpQFFR3i6x6Gs3l9V2dPu69pyM6yDKwZYC78kh2u2vASHBfVNohgwlkgOUnUNFnS9EElvF_UQQFpxFnS_l8WS5BcnNUyQKTpH1A2ByTBZ1Y4vkJOb0_z7RPOfMDlaLrZHNAcW_1SVf30TAaDbabJB0hIXXcXZUt2zfapLyLRUBIHuAD1GdEt3tK370Y_T8CCg3Y1qawMcsi-ADm1H6ORy0tMfquqjA_dFZr5Q15riP0JWU8w1XS3SLtYrX5"/>
+</div>
+<div class="absolute bottom-1 right-1 bg-primary text-white p-1.5 rounded-full border-2 border-background-dark">
+<span class="material-icons-round text-sm">verified</span>
+</div>
+</div>
+<h1 class="text-2xl font-bold mb-1">Marcus Thompson</h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Premium Member Since 2022</p>
+</header>
+<!-- Loyalty Points Card -->
+<div class="px-6 mb-8">
+<div class="bg-gradient-to-br from-primary to-blue-600 rounded-xl p-5 shadow-lg shadow-primary/20">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="text-white/80 text-xs font-medium uppercase tracking-wider mb-1">Loyalty Points</p>
+<h3 class="text-3xl font-bold text-white">1,250 <span class="text-sm font-normal opacity-80">pts</span></h3>
+</div>
+<div class="bg-white/20 p-2 rounded-lg">
+<span class="material-icons-round text-white">auto_awesome</span>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs text-white/90">
+<span>Silver Level</span>
+<span>250 pts to Gold</span>
+</div>
+<div class="w-full bg-black/20 h-2 rounded-full overflow-hidden">
+<div class="bg-white h-full rounded-full" style="width: 75%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Settings List Container -->
+<main class="flex-1 px-6 space-y-2 pb-24">
+<h2 class="text-xs font-bold text-slate-400 uppercase tracking-widest px-2 mb-3">Account Settings</h2>
+<div class="bg-slate-100 dark:bg-slate-800/40 rounded-xl overflow-hidden">
+<!-- Edit Profile -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-icons-round text-primary text-xl">person</span>
+</div>
+<span class="font-medium">Edit Profile</span>
+</div>
+<span class="material-icons-round text-slate-400">chevron_right</span>
+</button>
+<div class="h-px bg-slate-200 dark:bg-slate-700/50 mx-4"></div>
+<!-- Saved Addresses -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-icons-round text-primary text-xl">location_on</span>
+</div>
+<span class="font-medium">Saved Addresses</span>
+</div>
+<span class="material-icons-round text-slate-400">chevron_right</span>
+</button>
+<div class="h-px bg-slate-200 dark:bg-slate-700/50 mx-4"></div>
+<!-- Payment Methods -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-icons-round text-primary text-xl">payments</span>
+</div>
+<span class="font-medium">Payment Methods</span>
+</div>
+<span class="material-icons-round text-slate-400">chevron_right</span>
+</button>
+</div>
+<h2 class="text-xs font-bold text-slate-400 uppercase tracking-widest px-2 mt-6 mb-3">Preferences &amp; Support</h2>
+<div class="bg-slate-100 dark:bg-slate-800/40 rounded-xl overflow-hidden">
+<!-- Notification Settings -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-icons-round text-primary text-xl">notifications</span>
+</div>
+<span class="font-medium">Notification Settings</span>
+</div>
+<span class="material-icons-round text-slate-400">chevron_right</span>
+</button>
+<div class="h-px bg-slate-200 dark:bg-slate-700/50 mx-4"></div>
+<!-- Help Center -->
+<button class="w-full flex items-center justify-between p-4 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-icons-round text-primary text-xl">help_center</span>
+</div>
+<span class="font-medium">Help Center</span>
+</div>
+<span class="material-icons-round text-slate-400">chevron_right</span>
+</button>
+</div>
+<!-- Log Out Button -->
+<div class="pt-6 pb-12">
+<button class="w-full py-4 flex items-center justify-center gap-2 text-red-500 font-bold bg-red-500/10 rounded-xl hover:bg-red-500/20 transition-colors">
+<span class="material-icons-round text-xl">logout</span>
+                    Log Out
+                </button>
+<p class="text-center text-slate-500 text-xs mt-6">App Version 2.4.1 (Build 890)</p>
+</div>
+</main>
+<!-- iOS Bottom Tab Bar -->
+<nav class="fixed bottom-0 w-full max-w-md bg-white/80 dark:bg-background-dark/80 ios-blur border-t border-slate-200 dark:border-slate-800 px-8 py-3 pb-8 flex justify-between items-center z-50">
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-icons-round text-2xl">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-icons-round text-2xl">local_laundry_service</span>
+<span class="text-[10px] font-medium">Orders</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-icons-round text-2xl">local_offer</span>
+<span class="text-[10px] font-medium">Offers</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-icons-round text-2xl">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</nav>
+<!-- iOS Indicator Bar -->
+<div class="fixed bottom-1.5 left-1/2 -translate-x-1/2 w-32 h-1 bg-slate-900 dark:bg-white rounded-full z-[60] opacity-20"></div>
+</div>
+</body></html>

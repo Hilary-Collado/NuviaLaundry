@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Select Items to Wash</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex justify-center">
+<!-- Phone Container Simulation -->
+<div class="relative w-full max-w-md bg-background-light dark:bg-background-dark min-h-screen shadow-2xl flex flex-col">
+<!-- Header Section -->
+<header class="sticky top-0 z-30 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 pt-12 pb-4">
+<div class="flex items-center justify-between mb-6">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary/10 text-primary">
+<span class="material-icons-round">arrow_back_ios_new</span>
+</button>
+<h1 class="text-xl font-bold font-display">Select Items</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-primary/10 text-primary">
+<span class="material-icons-round">search</span>
+</button>
+</div>
+<!-- Horizontal Categories -->
+<div class="flex gap-3 overflow-x-auto hide-scrollbar pb-2">
+<button class="px-6 py-2 bg-primary text-white rounded-full whitespace-nowrap font-medium text-sm">
+                    Single Items
+                </button>
+<button class="px-6 py-2 bg-white dark:bg-primary/5 text-slate-500 dark:text-slate-400 rounded-full border border-slate-200 dark:border-primary/20 whitespace-nowrap font-medium text-sm">
+                    Sets &amp; Suits
+                </button>
+<button class="px-6 py-2 bg-white dark:bg-primary/5 text-slate-500 dark:text-slate-400 rounded-full border border-slate-200 dark:border-primary/20 whitespace-nowrap font-medium text-sm">
+                    By the Bag
+                </button>
+<button class="px-6 py-2 bg-white dark:bg-primary/5 text-slate-500 dark:text-slate-400 rounded-full border border-slate-200 dark:border-primary/20 whitespace-nowrap font-medium text-sm">
+                    Home &amp; Linen
+                </button>
+</div>
+</header>
+<!-- Main Content (Scrollable List) -->
+<main class="flex-1 px-6 pb-40 space-y-8 overflow-y-auto">
+<!-- Category: Popular Items -->
+<section>
+<div class="flex items-center justify-between mb-4 mt-2">
+<h2 class="text-sm font-bold uppercase tracking-wider text-slate-400">Single Items</h2>
+<span class="text-xs text-primary font-medium">8 Items available</span>
+</div>
+<div class="space-y-4">
+<!-- Item 1: T-Shirt -->
+<div class="flex items-center p-4 bg-white dark:bg-primary/5 rounded-xl border border-slate-100 dark:border-primary/10 shadow-sm">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mr-4">
+<span class="material-icons-round text-primary text-3xl">checkroom</span>
+</div>
+<div class="flex-1">
+<h3 class="font-semibold text-slate-800 dark:text-slate-100">T-Shirt / Polo</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">$2.50 / unit</p>
+</div>
+<div class="flex items-center gap-3 bg-slate-100 dark:bg-primary/10 p-1.5 rounded-full">
+<button class="w-8 h-8 flex items-center justify-center rounded-full bg-white dark:bg-background-dark text-slate-400">
+<span class="material-icons-round text-sm">remove</span>
+</button>
+<span class="w-6 text-center font-bold text-primary">3</span>
+<button class="w-8 h-8 flex items-center justify-center rounded-full bg-primary text-white">
+<span class="material-icons-round text-sm">add</span>
+</button>
+</div>
+</div>
+<!-- Item 2: Jeans -->
+<div class="flex items-center p-4 bg-white dark:bg-primary/5 rounded-xl border border-slate-100 dark:border-primary/10 shadow-sm">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mr-4">
+<span class="material-icons-round text-primary text-3xl">layers</span>
+</div>
+<div class="flex-1">
+<h3 class="font-semibold text-slate-800 dark:text-slate-100">Jeans / Trousers</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">$4.00 / unit</p>
+</div>
+<div class="flex items-center gap-3 bg-slate-100 dark:bg-primary/10 p-1.5 rounded-full">
+<button class="w-8 h-8 flex items-center justify-center rounded-full bg-white dark:bg-background-dark text-slate-400">
+<span class="material-icons-round text-sm">remove</span>
+</button>
+<span class="w-6 text-center font-bold text-slate-400">0</span>
+<button class="w-8 h-8 flex items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/30">
+<span class="material-icons-round text-sm">add</span>
+</button>
+</div>
+</div>
+<!-- Item 3: Dress -->
+<div class="flex items-center p-4 bg-white dark:bg-primary/5 rounded-xl border border-slate-100 dark:border-primary/10 shadow-sm">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mr-4">
+<span class="material-icons-round text-primary text-3xl">styler</span>
+</div>
+<div class="flex-1">
+<h3 class="font-semibold text-slate-800 dark:text-slate-100">Dress</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">$8.50 / unit</p>
+</div>
+<div class="flex items-center gap-3 bg-slate-100 dark:bg-primary/10 p-1.5 rounded-full">
+<button class="w-8 h-8 flex items-center justify-center rounded-full bg-white dark:bg-background-dark text-slate-400">
+<span class="material-icons-round text-sm">remove</span>
+</button>
+<span class="w-6 text-center font-bold text-primary">1</span>
+<button class="w-8 h-8 flex items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/30">
+<span class="material-icons-round text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: By the Bag -->
+<section>
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-sm font-bold uppercase tracking-wider text-slate-400">By the Bag</h2>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-4 bg-white dark:bg-primary/5 rounded-xl border border-slate-100 dark:border-primary/10 flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mb-3">
+<span class="material-icons-round text-primary text-4xl">shopping_bag</span>
+</div>
+<h3 class="font-bold text-sm">Small Bag</h3>
+<p class="text-xs text-slate-500 mb-4">Up to 5kg</p>
+<p class="font-bold text-primary mb-4">$15.00</p>
+<button class="w-full py-2 bg-primary/10 text-primary rounded-full text-sm font-bold">Add</button>
+</div>
+<div class="p-4 bg-white dark:bg-primary/5 rounded-xl border border-slate-100 dark:border-primary/10 flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mb-3">
+<span class="material-icons-round text-primary text-4xl">local_mall</span>
+</div>
+<h3 class="font-bold text-sm">Family Bag</h3>
+<p class="text-xs text-slate-500 mb-4">Up to 12kg</p>
+<p class="font-bold text-primary mb-4">$32.00</p>
+<button class="w-full py-2 bg-primary/10 text-primary rounded-full text-sm font-bold">Add</button>
+</div>
+</div>
+</section>
+<!-- Promotions Banner -->
+<div class="relative overflow-hidden bg-primary rounded-xl p-5 flex items-center">
+<div class="relative z-10">
+<h4 class="text-white font-bold text-lg mb-1">Weekly Special</h4>
+<p class="text-white/80 text-xs">20% off all bedding sets this week</p>
+</div>
+<div class="absolute -right-4 -top-4 opacity-10">
+<span class="material-icons-round text-9xl">auto_awesome</span>
+</div>
+</div>
+</main>
+<!-- Sticky Footer Summary -->
+<footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md p-6 bg-white dark:bg-background-dark border-t border-slate-100 dark:border-primary/10 rounded-t-xl z-50">
+<div class="flex items-center justify-between mb-4">
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400">Selected Items (4)</p>
+<p class="text-2xl font-bold text-slate-800 dark:text-slate-100">$16.00</p>
+</div>
+<div class="flex gap-1">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-slate-200 dark:bg-slate-700"></div>
+<div class="w-2 h-2 rounded-full bg-slate-200 dark:bg-slate-700"></div>
+</div>
+</div>
+<button class="w-full bg-primary py-4 rounded-full flex items-center justify-center gap-2 text-white font-bold text-lg shadow-xl shadow-primary/30 transition-transform active:scale-95">
+<span>View My Basket</span>
+<span class="material-icons-round">shopping_basket</span>
+</button>
+</footer>
+<!-- Progress Steps (Floating at Top) -->
+<div class="absolute top-4 left-0 w-full px-6 z-50 pointer-events-none">
+<div class="flex gap-2">
+<div class="h-1 flex-1 bg-primary rounded-full"></div>
+<div class="h-1 flex-1 bg-slate-200 dark:bg-slate-800 rounded-full opacity-50"></div>
+<div class="h-1 flex-1 bg-slate-200 dark:bg-slate-800 rounded-full opacity-50"></div>
+</div>
+</div>
+</div>
+</body></html>

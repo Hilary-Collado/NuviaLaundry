@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .ios-blur { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen font-display">
+<!-- Mobile Screen Container -->
+<div class="max-w-md mx-auto min-h-screen flex flex-col relative pb-24">
+<!-- Header Section -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 ios-blur px-6 pt-12 pb-4">
+<div class="flex items-center justify-between mb-6">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800">
+<span class="material-icons text-xl">arrow_back_ios_new</span>
+</button>
+<h1 class="text-xl font-bold">My Orders</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800">
+<span class="material-icons text-xl">help_outline</span>
+</button>
+</div>
+<!-- Segmented Control (Tabs) -->
+<div class="bg-slate-200 dark:bg-slate-800 p-1 rounded-full flex relative">
+<button class="flex-1 py-2.5 text-sm font-semibold rounded-full bg-white dark:bg-primary text-primary dark:text-white shadow-sm z-10">
+                    Active
+                </button>
+<button class="flex-1 py-2.5 text-sm font-semibold rounded-full text-slate-500 dark:text-slate-400 z-10">
+                    History
+                </button>
+</div>
+</header>
+<!-- Orders Content -->
+<main class="flex-1 px-6 space-y-4 pt-4 hide-scrollbar overflow-y-auto">
+<!-- Active Order Card 1 -->
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 rounded-lg shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-icons text-primary">local_laundry_service</span>
+</div>
+<div>
+<h3 class="font-bold text-lg">Sparkle Cleaners</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Estimated: Today, 6:00 PM</p>
+</div>
+</div>
+<span class="px-3 py-1 bg-primary/10 text-primary text-xs font-bold rounded-full uppercase tracking-wider">
+                        In Progress
+                    </span>
+</div>
+<div class="space-y-3 mb-5">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<p class="text-sm font-medium">Being Cleaned &amp; Pressed</p>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-2/3 rounded-full"></div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-800">
+<span class="text-lg font-bold">$34.50</span>
+<button class="bg-primary text-white px-6 py-2 rounded-full text-sm font-bold shadow-lg shadow-primary/30">
+                        Track Order
+                    </button>
+</div>
+</div>
+<!-- Active Order Card 2 -->
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 rounded-lg shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-orange-100 dark:bg-orange-500/10 flex items-center justify-center">
+<span class="material-icons text-orange-500">moped</span>
+</div>
+<div>
+<h3 class="font-bold text-lg">Fresh &amp; Fold Express</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Order #LX-9902</p>
+</div>
+</div>
+<span class="px-3 py-1 bg-orange-100 dark:bg-orange-500/10 text-orange-500 text-xs font-bold rounded-full uppercase tracking-wider">
+                        Picking Up
+                    </span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-800">
+<span class="text-lg font-bold">$18.20</span>
+<button class="bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-slate-100 px-6 py-2 rounded-full text-sm font-bold">
+                        Details
+                    </button>
+</div>
+</div>
+<!-- Past Order Label -->
+<div class="pt-6 pb-2">
+<h2 class="text-sm font-bold text-slate-400 uppercase tracking-widest">Recent History</h2>
+</div>
+<!-- Past Order Card -->
+<div class="bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 p-5 rounded-lg opacity-80">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Close up of clean laundry in basket" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqsa98seJqRssDM2ZERPs6KzBobFHdNILXlXym8AG0MtWTjLMHmJbAvf-HmXYGYkE7lZQqgvKtubbjyIdaT-slhAomSlAqlzxFq-OpBemLoP80ABAnKVOickDlwDPawQnc35PHDjMRa_INZHo8vIjGtvqv1lRQG5p0cEhOx3M6EUPDlglUH18fYQnHFRps0MGaYKtiu5ZH1eUlt47x3wsH98Ym3W6KwACo1XJLWam09JSH5DC8XOojwedc_wqIfDPsoXufZhGO24Yu"/>
+<div>
+<h3 class="font-bold text-lg text-slate-700 dark:text-slate-300">Blue Ribbon Laundry</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Oct 22, 2023 • 12 Items</p>
+</div>
+</div>
+<span class="px-3 py-1 bg-emerald-100 dark:bg-emerald-500/10 text-emerald-500 text-xs font-bold rounded-full uppercase tracking-wider">
+                        Delivered
+                    </span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-800">
+<span class="text-lg font-bold text-slate-700 dark:text-slate-300">$42.00</span>
+<div class="flex gap-2">
+<button class="p-2 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-400">
+<span class="material-icons text-sm">receipt</span>
+</button>
+<button class="bg-primary/20 text-primary px-6 py-2 rounded-full text-sm font-bold border border-primary/20">
+                            Reorder
+                        </button>
+</div>
+</div>
+</div>
+<!-- Past Order Card 2 -->
+<div class="bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 p-5 rounded-lg opacity-80">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
+<span class="material-icons text-slate-400">dry_cleaning</span>
+</div>
+<div>
+<h3 class="font-bold text-lg text-slate-700 dark:text-slate-300">City Dry Clean</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Oct 15, 2023 • 3 Items</p>
+</div>
+</div>
+<span class="px-3 py-1 bg-emerald-100 dark:bg-emerald-500/10 text-emerald-500 text-xs font-bold rounded-full uppercase tracking-wider">
+                        Delivered
+                    </span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-800">
+<span class="text-lg font-bold text-slate-700 dark:text-slate-300">$25.50</span>
+<button class="bg-primary/20 text-primary px-6 py-2 rounded-full text-sm font-bold border border-primary/20">
+                        Reorder
+                    </button>
+</div>
+</div>
+</main>
+<!-- iOS Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white/90 dark:bg-background-dark/90 ios-blur border-t border-slate-200 dark:border-slate-800 px-6 py-3 flex justify-between items-center">
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-icons">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-icons">assignment</span>
+<span class="text-[10px] font-medium">Orders</span>
+</button>
+<button class="bg-primary w-14 h-14 rounded-full -mt-10 flex items-center justify-center shadow-xl shadow-primary/40 border-4 border-white dark:border-background-dark">
+<span class="material-icons text-white text-3xl">add</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-icons">notifications</span>
+<span class="text-[10px] font-medium">Alerts</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-icons">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</nav>
+<!-- iOS Home Indicator -->
+<div class="fixed bottom-1 left-0 right-0 max-w-md mx-auto flex justify-center pointer-events-none">
+<div class="w-32 h-1.5 bg-slate-300 dark:bg-slate-700 rounded-full"></div>
+</div>
+</div>
+</body></html>

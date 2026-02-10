@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Error Modal - On-Demand Laundry</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                        "error-red": "#ff4d4d",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen overflow-hidden">
+<!-- Background App Preview (Mocking the Laundry App behind the modal) -->
+<div class="relative w-full max-w-md mx-auto h-screen bg-slate-100 dark:bg-[#0d141b] flex flex-col p-6 pointer-events-none blur-[2px]">
+<!-- Header -->
+<div class="flex justify-between items-center mb-8">
+<div>
+<h2 class="text-xs font-semibold text-primary uppercase tracking-widest">Current Service</h2>
+<p class="text-xl font-bold">Wash &amp; Fold</p>
+</div>
+<div class="w-12 h-12 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center">
+<span class="material-icons text-slate-400">person</span>
+</div>
+</div>
+<!-- Progress Tracker Mock -->
+<div class="space-y-4 mb-8">
+<div class="bg-white dark:bg-slate-900/50 p-4 rounded-xl border border-slate-200 dark:border-slate-800">
+<div class="flex justify-between mb-2">
+<span class="text-sm font-medium">Order #4492</span>
+<span class="text-sm text-primary font-bold">In Transit</span>
+</div>
+<div class="h-2 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-2/3"></div>
+</div>
+</div>
+</div>
+<!-- Booking Form Mock -->
+<div class="space-y-4">
+<div class="h-14 bg-white dark:bg-slate-900/50 rounded-xl border border-slate-200 dark:border-slate-800 flex items-center px-4">
+<span class="material-icons text-slate-400 mr-3">location_on</span>
+<div class="h-4 w-32 bg-slate-200 dark:bg-slate-800 rounded"></div>
+</div>
+<div class="h-14 bg-white dark:bg-slate-900/50 rounded-xl border border-slate-200 dark:border-slate-800 flex items-center px-4">
+<span class="material-icons text-slate-400 mr-3">credit_card</span>
+<div class="h-4 w-24 bg-slate-200 dark:bg-slate-800 rounded"></div>
+</div>
+</div>
+<div class="mt-auto">
+<div class="w-full h-14 bg-primary/20 rounded-full"></div>
+</div>
+</div>
+<!-- Modal Overlay -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-6 bg-black/60 backdrop-blur-sm">
+<!-- Error Modal Card -->
+<div class="w-full max-w-xs bg-white dark:bg-[#1a242e] rounded-xl shadow-2xl overflow-hidden border border-slate-200 dark:border-slate-800 flex flex-col items-center p-8">
+<!-- Status Icon Container -->
+<div class="relative mb-6">
+<!-- Glowing Outer Circle -->
+<div class="absolute inset-0 bg-error-red/20 rounded-full scale-125"></div>
+<!-- Main Icon Circle -->
+<div class="relative w-20 h-20 bg-error-red rounded-full flex items-center justify-center shadow-lg shadow-error-red/30">
+<span class="material-icons text-white text-4xl">close</span>
+</div>
+</div>
+<!-- Typography Stack -->
+<div class="text-center mb-8">
+<h1 class="text-2xl font-extrabold text-slate-900 dark:text-white mb-2">Oops!</h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed px-2">
+                    Something went wrong with your card. Please check your payment details and try again.
+                </p>
+</div>
+<!-- Action Buttons -->
+<div class="w-full space-y-3">
+<!-- Primary CTA -->
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-full transition-colors shadow-lg shadow-primary/20 active:scale-95 duration-100">
+                    Try Again
+                </button>
+<!-- Secondary Action -->
+<button class="w-full py-2 text-slate-500 dark:text-slate-400 font-medium hover:text-slate-700 dark:hover:text-slate-200 transition-colors">
+                    Cancel
+                </button>
+</div>
+</div>
+</div>
+<!-- Visual Polish: Status Bar (iOS style) -->
+<div class="fixed top-0 inset-x-0 h-10 px-6 flex justify-between items-center z-[60] pointer-events-none">
+<span class="text-sm font-bold text-slate-900 dark:text-white">9:41</span>
+<div class="flex gap-1.5 items-center">
+<span class="material-icons text-sm text-slate-900 dark:text-white">signal_cellular_4_bar</span>
+<span class="material-icons text-sm text-slate-900 dark:text-white">wifi</span>
+<span class="material-icons text-sm text-slate-900 dark:text-white">battery_full</span>
+</div>
+</div>
+</body></html>

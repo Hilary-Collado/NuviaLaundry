@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Error Modal - Laundry App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                        "error-soft": "#fee2e2",
+                        "error-main": "#ef4444",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark min-h-screen flex items-center justify-center p-4">
+<!-- iOS Simulation Container (Phone Frame) -->
+<div class="relative w-full max-w-[375px] h-[812px] bg-white dark:bg-slate-900 shadow-2xl overflow-hidden rounded-[3rem] border-8 border-slate-200 dark:border-slate-800">
+<!-- Status Bar -->
+<div class="flex justify-between items-center px-8 py-4 w-full">
+<span class="font-semibold text-sm">9:41</span>
+<div class="flex gap-1.5 items-center">
+<span class="material-icons text-xs">signal_cellular_alt</span>
+<span class="material-icons text-xs">wifi</span>
+<span class="material-icons text-xs rotate-90">battery_full</span>
+</div>
+</div>
+<!-- Background Content (Simulating the App Interface underneath the modal) -->
+<div class="px-6 pt-2 opacity-30 pointer-events-none">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-10 h-10 rounded-full bg-slate-200"></div>
+<div>
+<div class="w-24 h-4 bg-slate-200 rounded mb-1"></div>
+<div class="w-16 h-3 bg-slate-100 rounded"></div>
+</div>
+</div>
+<div class="w-full h-48 bg-slate-100 rounded-lg mb-6"></div>
+<div class="space-y-4">
+<div class="h-12 bg-slate-100 rounded-lg"></div>
+<div class="h-12 bg-slate-100 rounded-lg"></div>
+<div class="h-12 bg-slate-100 rounded-lg"></div>
+</div>
+</div>
+<!-- Backdrop Overlay -->
+<div class="absolute inset-0 bg-slate-900/40 backdrop-blur-sm flex items-center justify-center p-6 z-10">
+<!-- Modal Card -->
+<div class="bg-white dark:bg-slate-900 w-full rounded-lg p-8 shadow-[0_20px_50px_rgba(0,0,0,0.2)] flex flex-col items-center text-center">
+<!-- Error Icon -->
+<div class="w-16 h-16 bg-error-soft dark:bg-red-500/20 rounded-full flex items-center justify-center mb-6">
+<span class="material-icons text-error-main text-4xl">priority_high</span>
+</div>
+<!-- Text Content -->
+<h2 class="text-xl font-bold text-slate-900 dark:text-white mb-3">
+                    Payment Failed
+                </h2>
+<p class="text-slate-500 dark:text-slate-400 text-[15px] leading-relaxed mb-8">
+                    We couldn't process your payment for the scheduled pickup. Please update your payment details or try another card.
+                </p>
+<!-- Action Buttons -->
+<div class="w-full space-y-3">
+<button class="w-full bg-primary hover:bg-blue-600 text-white font-semibold py-4 rounded-full transition-colors shadow-lg shadow-primary/20">
+                        Update Payment
+                    </button>
+<button class="w-full bg-transparent text-slate-400 dark:text-slate-500 font-medium py-3 rounded-full hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                        Close
+                    </button>
+</div>
+</div>
+</div>
+<!-- iOS Home Indicator -->
+<div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1 bg-slate-300 dark:bg-slate-700 rounded-full"></div>
+</div>
+</body></html>

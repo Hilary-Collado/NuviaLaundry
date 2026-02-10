@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Laundry Progress Status</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "status-completed": "#137fec",
+                        "status-pending": "#e2e8f0",
+                        "background-light": "#f8fafc",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            min-height: 100dvh;
+        }
+        .step-line {
+            width: 2px;
+            height: 100%;
+            position: absolute;
+            left: 11px;
+            top: 24px;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light font-display text-slate-900 min-h-screen flex justify-center">
+<div class="w-full max-w-[430px] bg-white min-h-screen shadow-2xl flex flex-col relative overflow-hidden">
+<div class="h-12 w-full"></div>
+<header class="px-6 py-4 flex items-center justify-between">
+<button class="p-2 -ml-2 hover:bg-slate-100 rounded-full transition-colors">
+<span class="material-icons text-slate-800">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold">Order Tracking</h1>
+<button class="p-2 -mr-2 hover:bg-slate-100 rounded-full transition-colors text-primary font-semibold text-sm">
+            Help
+        </button>
+</header>
+<div class="px-6 py-4">
+<div class="bg-slate-50 border border-slate-100 p-5 rounded-3xl flex items-center justify-between">
+<div>
+<p class="text-xs font-medium text-slate-500 uppercase tracking-wider mb-1">Order #LAU-9821</p>
+<h2 class="text-xl font-bold text-slate-900">In Progress</h2>
+</div>
+<div class="w-14 h-14 bg-white rounded-2xl shadow-sm flex items-center justify-center border border-slate-100">
+<span class="material-symbols-outlined text-primary text-3xl">local_laundry_service</span>
+</div>
+</div>
+</div>
+<main class="flex-1 overflow-y-auto px-8 py-6 pb-32">
+<div class="space-y-0">
+<div class="relative pb-10">
+<div class="step-line bg-status-completed"></div>
+<div class="flex gap-6">
+<div class="relative z-10">
+<div class="w-6 h-6 rounded-full bg-status-completed flex items-center justify-center ring-4 ring-blue-50">
+<span class="material-icons text-white text-sm">check</span>
+</div>
+</div>
+<div>
+<h3 class="font-bold text-slate-900">Pickup Confirmed</h3>
+<p class="text-sm text-slate-500 mt-1">October 25, 2:00 PM</p>
+<p class="text-xs text-slate-400 mt-2">Driver is assigned to your location</p>
+</div>
+</div>
+</div>
+<div class="relative pb-10">
+<div class="step-line bg-status-completed"></div>
+<div class="flex gap-6">
+<div class="relative z-10">
+<div class="w-6 h-6 rounded-full bg-status-completed flex items-center justify-center ring-4 ring-blue-50">
+<span class="material-icons text-white text-sm">check</span>
+</div>
+</div>
+<div>
+<h3 class="font-bold text-slate-900">Laundry Picked Up</h3>
+<p class="text-sm text-slate-500 mt-1">October 25, 2:15 PM</p>
+<div class="mt-3 flex items-center gap-3 bg-slate-50 p-3 rounded-2xl border border-slate-100">
+<img alt="Driver" class="w-8 h-8 rounded-full bg-slate-200" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTlLWfOqIKVQUIrLY9gkfjJ8EW6_PKpCMJ9rrR5qjBufWiHEt0LdnTklae2tS5_J1OqFIPQUrJDVYOmuWjDVvrORxegSoSKU4yQWl8cDxiNJjhR7HaFIDiX7QiCn6RJrWjORZp53oyJcWQ-dfjv-yPci67pVvUCUQFIuGOWcrDRkKl5VtwRivTvLJw_i-g_k7yhwgDkEIJ5Bf1OBDhIC5SP1IalHS3_XVFct7i6fCqtZu2c5Jm2bJsBGXKmMhw5zkEqptGh5iZEOh5"/>
+<div>
+<p class="text-xs font-bold">Marcus Johnson</p>
+<p class="text-[10px] text-slate-500">Pickup Agent</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="relative pb-10">
+<div class="step-line bg-slate-200"></div>
+<div class="flex gap-6">
+<div class="relative z-10">
+<div class="w-6 h-6 rounded-full bg-status-completed flex items-center justify-center ring-4 ring-blue-100">
+<div class="w-2 h-2 bg-white rounded-full"></div>
+</div>
+</div>
+<div>
+<h3 class="font-bold text-primary">In Cleaning</h3>
+<p class="text-sm text-slate-500 mt-1">Estimated finish: 6:00 PM</p>
+<p class="text-xs text-slate-400 mt-2 italic">Your clothes are being professionally washed and dried.</p>
+</div>
+</div>
+</div>
+<div class="relative pb-10">
+<div class="step-line bg-slate-200"></div>
+<div class="flex gap-6">
+<div class="relative z-10">
+<div class="w-6 h-6 rounded-full bg-slate-200 flex items-center justify-center">
+</div>
+</div>
+<div>
+<h3 class="font-bold text-slate-400">Quality Check</h3>
+<p class="text-xs text-slate-300 mt-1">Pending</p>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="flex gap-6">
+<div class="relative z-10">
+<div class="w-6 h-6 rounded-full bg-slate-200 flex items-center justify-center">
+</div>
+</div>
+<div>
+<h3 class="font-bold text-slate-400">Ready for Delivery</h3>
+<p class="text-xs text-slate-300 mt-1">Estimated: Tomorrow morning</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div class="absolute bottom-0 left-0 right-0 p-6 bg-white/90 backdrop-blur-xl border-t border-slate-100">
+<div class="flex gap-4 mb-6">
+<button class="flex-1 bg-slate-900 text-white font-bold py-4 rounded-2xl shadow-lg active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span class="material-icons text-sm">chat</span>
+                Support
+            </button>
+<button class="flex-1 bg-white border-2 border-slate-100 text-slate-900 font-bold py-4 rounded-2xl active:scale-[0.98] transition-all">
+                Details
+            </button>
+</div>
+<div class="flex justify-center">
+<div class="w-32 h-1.5 bg-slate-200 rounded-full"></div>
+</div>
+</div>
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+</div>
+
+</body></html>
